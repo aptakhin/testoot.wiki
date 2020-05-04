@@ -1,3 +1,4 @@
+* git checkout master
 * git diff | grep . && echo 'Uncommited diff'
 * Remove `dev` from already incremented version in `regress/__init__.py`. Now it's SemVer `$VERSION`.
 * `./TEST.sh`
