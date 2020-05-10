@@ -10,4 +10,4 @@
 * `git commit -a -m "v$VERSION"`
 * `git tag v$VERSION`
 * `git push --tags`
-* Edit and publish release at https://github.com/aptakhin/testoot/releases
+* Edit and publish release at https://github.com/aptakhin/testoot/tags
